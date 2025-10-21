@@ -1,0 +1,10 @@
+/build/
+/.gradle/
+/.idea/
+/.git/
+/gradle/
+/solution/
+/src/main/resources/.idea/
+gradle*
+.DS_Store
+
